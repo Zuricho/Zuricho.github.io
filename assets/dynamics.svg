@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 420" width="600" height="420">
+  <defs>
+    <linearGradient id="haze" x1=".24" y1="0" x2=".61" y2=".75">
+      <stop stop-color="#006264"/>
+      <stop offset=".36" stop-color="#70dbbc"/>
+      <stop offset=".61" stop-color="#ffffb5"/>
+      <stop offset="1" stop-color="#5ec3a8"/>
+    </linearGradient>
+    <linearGradient id="crest" x1=".56" y1=".18" x2=".71" y2=".51">
+      <stop stop-color="#fffeb1"/>
+      <stop offset=".45" stop-color="#85eac3"/>
+      <stop offset=".81" stop-color="#019990"/>
+      <stop offset="1" stop-color="#065d5d"/>
+    </linearGradient>
+    <linearGradient id="deep" x1=".64" y1=".08" x2=".43" y2="1.04">
+      <stop stop-color="#007a69"/>
+      <stop offset=".45" stop-color="#043537"/>
+      <stop offset=".8" stop-color="#005752"/>
+      <stop offset="1" stop-color="#03af97"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffff99"/>
+      <stop offset="1" stop-color="#fffca5" stop-opacity="0"/>
+    </radialGradient>
+    <path id="wave" d="M-220 204C148 553 280 -114 810 43"/>
+    <g id="fan">
+      <use xlink:href="#wave"/>
+      <use xlink:href="#wave" transform="rotate(1 254 169)"/>
+      <use xlink:href="#wave" transform="rotate(2 254 169)"/>
+      <use xlink:href="#wave" transform="rotate(3 254 169)"/>
+      <use xlink:href="#wave" transform="rotate(4 254 169)"/>
+    </g>
+    <g id="surf" fill="none" stroke="#f6ffcc" stroke-width="1.6">
+      <use xlink:href="#fan"/>
+      <use xlink:href="#fan" transform="rotate(5 254 169)"/>
+      <use xlink:href="#fan" transform="rotate(10 254 169)"/>
+      <use xlink:href="#fan" transform="rotate(15 254 169)"/>
+      <use xlink:href="#fan" transform="rotate(20 254 169)"/>
+      <use xlink:href="#fan" transform="rotate(25 254 169)"/>
+    </g>
+  </defs>
+  <path fill="url(#haze)" d="M0 0H600V420H0Z"/>
+  <ellipse cx="535" cy="56" rx="348" ry="226" fill="url(#halo)"/>
+  <path fill="url(#crest)" d="M0 302C280 228 305 13 600 27V420H0Z"/>
+  <use xlink:href="#surf" opacity=".77"/>
+  <path fill="url(#deep)" d="M0 173C197 106 355 521 600 133V420H0Z"/>
+  <use xlink:href="#surf" transform="translate(593 96) scale(-1 1) rotate(-4 254 169)" opacity=".55"/>
+</svg>

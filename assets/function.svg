@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 420" width="600" height="420">
+  <defs>
+    <linearGradient id="back" x2=".12" y2="1">
+      <stop stop-color="#fa3a08"/>
+      <stop offset="1" stop-color="#ff9957"/>
+    </linearGradient>
+    <linearGradient id="light" x1=".47" y1="0" x2=".54" y2=".63">
+      <stop stop-color="#ffae64"/>
+      <stop offset=".35" stop-color="#ff510f"/>
+      <stop offset=".69" stop-color="#e91804"/>
+      <stop offset="1" stop-color="#ac0f03"/>
+    </linearGradient>
+    <linearGradient id="shade" x1=".35" y1=".22" x2=".95" y2=".27">
+      <stop stop-color="#230404"/>
+      <stop offset=".49" stop-color="#770600"/>
+      <stop offset="1" stop-color="#fc2100"/>
+    </linearGradient>
+    <g id="plane">
+      <path d="M0 0 81 71-39 711-120 640Z" fill="url(#light)"/>
+      <path d="M81 71 131 -51 11 589-39 711Z" fill="url(#shade)"/>
+      <path d="M0 0 81 71" fill="none" stroke="#ffc07b" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <path fill="url(#back)" d="M0 0H600V420H0Z"/>
+  <g transform="rotate(5 300 210)">
+    <use xlink:href="#plane" x="720" y="-86"/>
+    <use xlink:href="#plane" x="590" y="-35"/>
+    <use xlink:href="#plane" x="460" y="16"/>
+    <use xlink:href="#plane" x="330" y="67"/>
+    <use xlink:href="#plane" x="200" y="118"/>
+    <use xlink:href="#plane" x="70" y="169"/>
+    <use xlink:href="#plane" x="-60" y="220"/>
+    <use xlink:href="#plane" x="-190" y="271"/>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 420" width="600" height="420">
+  <defs>
+    <linearGradient id="sky" x2=".3" y2="1">
+      <stop stop-color="#1421db"/>
+      <stop offset=".56" stop-color="#314eff"/>
+      <stop offset="1" stop-color="#516aff"/>
+    </linearGradient>
+    <linearGradient id="disc" x1=".8" y1=".1" x2=".2" y2=".8">
+      <stop stop-color="#080914"/>
+      <stop offset=".63" stop-color="#080915"/>
+      <stop offset="1" stop-color="#1c2461"/>
+    </linearGradient>
+    <ellipse id="ring" cx="161" cy="0" rx="84" ry="163" transform="rotate(37 161 0)" fill="url(#disc)" stroke="#fffef3" stroke-width="3.6"/>
+    <g id="run">
+      <use xlink:href="#ring"/>
+      <use xlink:href="#ring" transform="rotate(5)"/>
+      <use xlink:href="#ring" transform="rotate(10)"/>
+      <use xlink:href="#ring" transform="rotate(15)"/>
+      <use xlink:href="#ring" transform="rotate(20)"/>
+      <use xlink:href="#ring" transform="rotate(25)"/>
+    </g>
+    <g id="quarter">
+      <use xlink:href="#run"/>
+      <use xlink:href="#run" transform="rotate(30)"/>
+      <use xlink:href="#run" transform="rotate(60)"/>
+    </g>
+    <clipPath id="join">
+      <path d="M0 -380V0L120 380H380V-380Z"/>
+    </clipPath>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H600V420H0Z"/>
+  <g transform="translate(300 210) rotate(-29) scale(.88 .49)">
+    <use xlink:href="#quarter"/>
+    <use xlink:href="#quarter" transform="rotate(90)"/>
+    <use xlink:href="#quarter" transform="rotate(180)"/>
+    <use xlink:href="#quarter" transform="rotate(270)"/>
+    <g clip-path="url(#join)">
+      <use xlink:href="#quarter"/>
+      <use xlink:href="#quarter" transform="rotate(90)"/>
+    </g>
+  </g>
+</svg>
