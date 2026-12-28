@@ -1,4 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
-  <style>@media (prefers-color-scheme: dark) {path {stroke: #fff}}</style>
-  <path stroke="#141414" stroke-width="4.8" d="M20 1v38M1 20h38M10.5 3.55l19 32.9M3.55 10.5l32.9 19M3.55 29.5l32.9-19M10.5 36.45l19-32.9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="blue" x2="1" y2=".08">
+      <stop stop-color="#1445bd"/><stop offset=".21" stop-color="#3274ff"/><stop offset=".54" stop-color="#59bdff"/><stop offset=".82" stop-color="#318bff"/><stop offset="1" stop-color="#1351df"/>
+    </linearGradient>
+    <linearGradient id="aqua" x2="1" y2=".14">
+      <stop stop-color="#008685"/><stop offset=".35" stop-color="#15dcb7"/><stop offset=".65" stop-color="#57efce"/><stop offset="1" stop-color="#03a097"/>
+    </linearGradient>
+    <linearGradient id="bridge" x2="1" y2="0">
+      <stop stop-color="#2778f3"/><stop offset=".62" stop-color="#15c7db"/><stop offset="1" stop-color="#0dc79c"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" y1=".48" x2="1" y2=".5">
+      <stop stop-color="#e9415d"/><stop offset=".18" stop-color="#ff7461"/><stop offset=".38" stop-color="#ffab6a"/><stop offset=".6" stop-color="#ff7259"/><stop offset=".9" stop-color="#ffb845"/><stop offset="1" stop-color="#ffda84"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" fill="none">
+    <path d="M53 29C59 38 46 42 39 42S35 55 24 59" stroke="#db4b42" stroke-width="7"/>
+    <path d="M53 28C59 37 46 41 39 41S35 54 24 58" stroke="url(#tail)" stroke-width="7"/>
+    <path d="M53 30C55 36 46 39 39 39M34 42Q31 53 24 56" stroke="#fff" stroke-opacity=".6" stroke-width="1.7"/>
+    <path d="M18 12C34 6 32 8 35 16Q39 27 47 14" stroke="url(#bridge)" stroke-width="6"/>
+    <path d="M26 8C33 5 33 9 35 13" stroke="#fff" stroke-opacity=".64" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(20 29) rotate(20)">
+    <path fill="#1f43ae" d="M-11-18C-11-12 11-17 11-12V-4C11-9-11-4-11-10ZM-11-2C-11 4 11-1 11 4V12C11 7-11 12-11 6Z"/>
+    <path fill="#1c51d6" d="M-11 14C-11 20 2 15 6 18Q10 19 8 23Q7 26 3 25C-1 24-11 27-11 22Z"/>
+    <path fill="url(#blue)" d="M-11-18C-11-22-2-21 5-24L6-18C2-15-11-16-11-10ZM-11-2C-11-9 11-6 11-12V-4C11 2-11-1-11 6ZM-11 14C-11 7 11 10 11 4V12C11 18-11 15-11 22Z"/>
+    <path fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".65" d="M-8-19Q-5-20 2-21M-8-2Q-5-4 3-5M-8 14Q-5 12 3 11"/>
+  </g>
+  <g transform="translate(49 19) rotate(-15)">
+    <path fill="#008880" d="M-4-10C-4-15 10-14 10-9V-1C9-8-5-1-4-10ZM-10 1C-10 7 10 3 10 7V15C10 11-10 15-10 9Z"/>
+    <path fill="url(#aqua)" d="M-10 1C-10-6 10-2 10-9V-1C10 6-10 3-10 9ZM-2 14C1 12 10 13 10 7V15C10 20 3 19 1 20Z"/>
+    <path fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".73" d="M-7 1Q-3-1 5-2M2 15Q5 15 7 13"/>
+  </g>
 </svg>

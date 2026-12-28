@@ -10,13 +10,14 @@
   <title>Bozitao Zhong — Computational Biology</title>
   <link rel="icon" href="assets/mark.svg">
   <link rel="preload" href="assets/tabletop.webp" as="image">
-  <link rel="preload" href="assets/knot.webp" as="image">
+  <link rel="preload" href="assets/protein.webp" as="image">
   <script>
     try {
       if (localStorage.getItem('folio-theme') === 'dark') document.documentElement.dataset.theme = 'dark'
     } catch {}
   </script>
   <link rel="stylesheet" href="styles.css">
+  <script defer src="publications.js"></script>
   <script defer src="script.js"></script>
 </head>
 <body>
@@ -44,7 +45,7 @@
   <div class="tabletop" aria-hidden="true"></div>
   <header class="masthead">
     <a href="#home" class="logo" aria-label="Bozitao Zhong home">
-      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 1v38M1 20h38M10.5 3.55l19 32.9M3.55 10.5l32.9 19M3.55 29.5l32.9-19M10.5 36.45l19-32.9"/></svg>
+      <img src="assets/mark.svg" width="44" height="44" alt="">
     </a>
     <a href="#home" class="reader-back"><svg aria-hidden="true"><use href="#arrow"/></svg> Back</a>
     <div class="read-progress" aria-hidden="true"></div>
@@ -81,8 +82,8 @@
             <a class="foot-link read-link" href="#/research">View research <svg aria-hidden="true"><use href="#arrow"/></svg></a>
             <a class="foot-link" href="_media/resume.pdf" target="_blank" rel="noopener noreferrer">Résumé <svg aria-hidden="true"><use href="#up-right"/></svg></a>
           </div>
-          <a class="sculpture" href="#/research" tabindex="-1" aria-label="Explore Bozitao Zhong’s research">
-            <img src="assets/knot.webp" alt="" draggable="false" fetchpriority="high">
+          <a class="sculpture" href="#/research" tabindex="-1" aria-label="Explore Bozitao Zhong’s research" title="Trp-cage · PDB 1L2Y">
+            <img src="assets/protein.webp" alt="Glass ribbon model of Trp-cage with the tryptophan side chain in gold" draggable="false" fetchpriority="high">
           </a>
         </div>
       </section>
@@ -97,17 +98,17 @@
             </div>
             <div class="projects">
               <button type="button" class="project" aria-expanded="false" aria-controls="detail">
-                <img src="assets/evolution.svg" alt="" draggable="false">
+                <img src="assets/evolution.webp" alt="" draggable="false">
                 <span>Evolution <svg aria-hidden="true"><use href="#arrow"/></svg></span>
                 <small>Genes and proteins</small>
               </button>
               <button type="button" class="project" aria-expanded="false" aria-controls="detail">
-                <img src="assets/function.svg" alt="" draggable="false">
+                <img src="assets/function.webp" alt="" draggable="false">
                 <span>Function <svg aria-hidden="true"><use href="#arrow"/></svg></span>
                 <small>Protein design</small>
               </button>
               <button type="button" class="project" aria-expanded="false" aria-controls="detail">
-                <img src="assets/dynamics.svg" alt="" draggable="false">
+                <img src="assets/dynamics.webp" alt="" draggable="false">
                 <span>Dynamics <svg aria-hidden="true"><use href="#arrow"/></svg></span>
                 <small>Conformational changes</small>
               </button>
@@ -135,17 +136,17 @@
           <div class="bio">
             <h2>Publications</h2>
             <div class="featured">
+              <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/49c1879ae366644ce2c17fb39ddea982-Abstract-Conference.html" target="_blank" rel="noopener noreferrer" title="VenusX: Unlocking Fine-Grained Functional Understanding of Proteins"><span>VenusX</span><small>ICLR 2026</small><svg aria-hidden="true"><use href="#up-right"/></svg></a>
+              <a href="https://doi.org/10.1002/advs.202511636" target="_blank" rel="noopener noreferrer" title="Accurate generation of conformational ensembles for intrinsically disordered proteins with IDPFold"><span>IDPFold</span><small>Advanced Science 2025</small><svg aria-hidden="true"><use href="#up-right"/></svg></a>
               <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/2e68b2367d2e0bc8dd6f0ff86e07c2eb-Abstract-Datasets_and_Benchmarks_Track.html" target="_blank" rel="noopener noreferrer" title="ReactZyme: A Benchmark for Enzyme-Reaction Prediction"><span>ReactZyme</span><small>NeurIPS 2024</small><svg aria-hidden="true"><use href="#up-right"/></svg></a>
-              <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/96a54c09569ebbdd9ecb22f5012e6b66-Abstract-Conference.html" target="_blank" rel="noopener noreferrer" title="DiffPack: A Torsional Diffusion Model for Autoregressive Protein Side-Chain Packing"><span>DiffPack</span><small>NeurIPS 2023</small><svg aria-hidden="true"><use href="#up-right"/></svg></a>
-              <a href="https://dl.acm.org/doi/abs/10.1145/3503470.3503471" target="_blank" rel="noopener noreferrer" title="ParaFold: Paralleling AlphaFold for Large-Scale Predictions"><span>ParaFold</span><small>HPC Asia 2022</small><svg aria-hidden="true"><use href="#up-right"/></svg></a>
             </div>
           </div>
           <div class="home-links">
-            <a class="foot-link read-link" href="#/publications"><span>All <span data-count>32</span> papers</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="foot-link read-link" href="#/publications"><span>All <span data-count>48</span> papers</span> <svg aria-hidden="true"><use href="#arrow"/></svg></a>
             <a class="foot-link" href="https://scholar.google.com/citations?user=6k_LhSoAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar <svg aria-hidden="true"><use href="#up-right"/></svg></a>
           </div>
           <a class="sculpture" href="#/publications" tabindex="-1" aria-label="View all publications">
-            <img src="assets/bloom.webp" alt="" draggable="false">
+            <img src="assets/books.webp" alt="" draggable="false">
           </a>
         </div>
       </section>
@@ -166,7 +167,7 @@
             <a class="foot-link" href="https://github.com/Zuricho" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true"><use href="#up-right"/></svg></a>
             <a class="foot-link" href="https://scholar.google.com/citations?user=6k_LhSoAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar <svg aria-hidden="true"><use href="#up-right"/></svg></a>
           </div>
-          <figure class="sculpture"><img src="assets/at.webp" alt="" draggable="false"></figure>
+          <figure class="sculpture"><img src="assets/mail.webp" alt="" draggable="false"></figure>
         </div>
       </section>
     </div>
@@ -186,7 +187,7 @@
             <a href="_media/resume.pdf" target="_blank" rel="noopener noreferrer">Résumé <svg aria-hidden="true"><use href="#up-right"/></svg></a>
           </div>
         </div>
-        <img class="article-art" src="assets/knot.webp" alt="" draggable="false">
+        <img class="article-art" src="assets/protein.webp" alt="Trp-cage miniprotein, PDB 1L2Y" draggable="false">
       </header>
       <hr class="article-rule">
 
@@ -210,236 +211,34 @@
 
       <section class="papers" id="full-paper-list" aria-labelledby="papers-title">
         <div class="papers-head">
-          <h2 id="papers-title"><span class="list-label">Publications</span> <span class="total" data-count>32</span><span class="list-unit"> papers and preprints</span></h2>
-          <label class="search"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" placeholder="Search papers" aria-label="Search papers" autocomplete="off" spellcheck="false"></label>
+          <h2 id="papers-title"><span class="list-label">Publications</span> <span class="total" data-count>48</span><span class="list-unit"> papers and preprints</span></h2>
+          <span class="sync-date"></span>
         </div>
-        <p class="results" role="status"></p>
-        <ol class="paper-list">
-          <li>
-            <a href="https://doi.org/10.1021/acs.jcim.5c00140" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">01</span>
-              <span class="paper-text"><span class="paper-title">Personalized Energy Adaptation through Reweighting Learning (PEARL) Force Field for Intrinsically Disordered Proteins.</span><small>Ji, X. et al. · J. Chem. Inf. Model. 65, 3669–3681 (2025).</small></span>
+        <div class="paper-tools" role="search" aria-label="Find publications">
+          <label class="search"><svg aria-hidden="true"><use href="#search"/></svg>
+            <input type="search" placeholder="Search papers, authors, venues" aria-label="Search papers" autocomplete="off" spellcheck="false">
+          </label>
+          <label class="pick"><select aria-label="Topic" id="paper-topic"><option value="">All topics</option></select></label>
+          <label class="pick"><select aria-label="Publication type" id="paper-kind"><option value="">All types</option></select></label>
+          <label class="pick"><select aria-label="Year" id="paper-year"><option value="">All years</option></select></label>
+        </div>
+        <div class="filter-report" hidden>
+          <p class="results" role="status"></p>
+          <button type="button" class="reset-filters">Clear filters</button>
+        </div>
+        <ol class="paper-list" role="list"></ol>
+        <template id="paper-card">
+          <li class="paper">
+            <div class="paper-meta">
+              <span class="year"></span>
+              <span class="venue"></span>
               <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
+            </div>
+            <h3><a class="paper-title" target="_blank" rel="noopener noreferrer"></a></h3>
+            <p class="authors"></p>
+            <div class="paper-tags"></div>
           </li>
-          <li>
-            <a href="https://www.biorxiv.org/content/10.1101/2025.02.26.640480v2.abstract" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">02</span>
-              <span class="paper-text"><span class="paper-title">Harnessing A Unified Multi-modal Sequence Modeling to unveil Protein-DNA Interdependency.</span><small>Li, M. et al. · bioRxiv · 10.1101/2025.02.26.640480 (2025)</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.7.013229" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">03</span>
-              <span class="paper-text"><span class="paper-title">Entropy-driven zero-shot deep learning model selection for viral proteins.</span><small>Yu, Y., Jiang, F., Zhong, B., Hong, L. &amp; Li, M. · Phys. Rev. Research 7, 013229 (2025).</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.biorxiv.org/content/10.1101/2025.01.06.631498v1.abstract" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">04</span>
-              <span class="paper-text"><span class="paper-title">Discovery of Expression-Governing Residues in Proteins</span><small>bioRxiv · Preprint</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/mlf2.12157" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">05</span>
-              <span class="paper-text"><span class="paper-title">Protein engineering in the deep learning era.</span><small>Zhou, B. et al. · mLife 3, 477–491 (2024).</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://ieeexplore.ieee.org/abstract/document/10822035" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">06</span>
-              <span class="paper-text"><span class="paper-title">Protein Representation Learning with Sequence Information Embedding: Does it Always Lead to a Better Performance?</span><small>Tan, Y., Zheng, L., Zhong, B., Hong, L. &amp; Zhou, B. · IEEE International Conference on Bioinformatics and Biomedicine (BIBM) 233–239 (2024).</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://openreview.net/forum?id=sOU2rNqo90" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">07</span>
-              <span class="paper-text"><span class="paper-title">Learning temperature-aware representations from millions of annotated protein sequences.</span><small>Li, M. et al. · NeurIPS 2024 Workshop Foundation Models for Science (2024).</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.nature.com/articles/s41421-024-00728-2" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">08</span>
-              <span class="paper-text"><span class="paper-title">A conditional protein diffusion model generates artificial programmable endonuclease sequences with enhanced activity</span><small>Cell Discovery</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.nature.com/articles/s41467-024-51563-8" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">09</span>
-              <span class="paper-text"><span class="paper-title">Pretrainable geometric graph neural network for antibody affinity maturation</span><small>Nature Communications</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/2e68b2367d2e0bc8dd6f0ff86e07c2eb-Abstract-Datasets_and_Benchmarks_Track.html" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">10</span>
-              <span class="paper-text"><span class="paper-title">ReactZyme: A Benchmark for Enzyme-Reaction Prediction</span><small>NeurIPS 2024 · Datasets and Benchmarks</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://arxiv.org/abs/2408.06391" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">11</span>
-              <span class="paper-text"><span class="paper-title">Autoregressive Enzyme Function Prediction with Multi-scale Multi-modality Fusion</span><small>arXiv</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://pubs.acs.org/doi/abs/10.1021/acs.jcim.4c00689" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">12</span>
-              <span class="paper-text"><span class="paper-title">Simple, Efficient, and Scalable Structure-Aware Adapter Boosts Protein Language Models</span><small>Journal of Chemical Information and Modeling</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.biorxiv.org/content/10.1101/2024.05.05.592611v3.abstract" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">13</span>
-              <span class="paper-text"><span class="paper-title">Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models</span><small>bioRxiv · Preprint</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.biorxiv.org/content/10.1101/2024.04.15.589672v3.abstract" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">14</span>
-              <span class="paper-text"><span class="paper-title">ProSST: Protein Language Modeling with Quantized Structure and Disentangled Attention</span><small>bioRxiv · Preprint</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://arxiv.org/abs/2402.10433" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">15</span>
-              <span class="paper-text"><span class="paper-title">Fusing Neural and Physical: Augment Protein Conformation Sampling with Tractable Simulations</span><small>arXiv</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.biorxiv.org/content/10.1101/2024.02.10.579743v3.abstract" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">16</span>
-              <span class="paper-text"><span class="paper-title">Scaffold-Lab: Critical Evaluation and Ranking of Protein Backbone Generation Methods in A Unified Framework</span><small>bioRxiv · Preprint</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.biorxiv.org/content/10.1101/2024.11.13.623508v1.abstract" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">17</span>
-              <span class="paper-text"><span class="paper-title">Harnessing Protein Language Model for Structure-Based Discovery of Highly Efficient and Robust PET Hydrolases</span><small>bioRxiv · Preprint</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.biorxiv.org/content/10.1101/2024.10.06.616860v1.abstract" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">18</span>
-              <span class="paper-text"><span class="paper-title">How to select the best zero-shot model for the viral proteins?</span><small>bioRxiv · Preprint</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://pubs.rsc.org/en/content/articlehtml/2024/sc/d3sc06221j" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">19</span>
-              <span class="paper-text"><span class="paper-title">Mn2+-induced structural flexibility enhances the entire catalytic cycle and the cleavage of mismatches in prokaryotic argonaute proteins</span><small>Chemical Science</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/96a54c09569ebbdd9ecb22f5012e6b66-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">20</span>
-              <span class="paper-text"><span class="paper-title">DiffPack: A Torsional Diffusion Model for Autoregressive Protein Side-Chain Packing</span><small>NeurIPS 2023</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://arxiv.org/abs/2312.00080" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">21</span>
-              <span class="paper-text"><span class="paper-title">PDB-Struct: A Comprehensive Benchmark for Structure-based Protein Design</span><small>arXiv</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://arxiv.org/abs/2306.03117" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">22</span>
-              <span class="paper-text"><span class="paper-title">Str2Str: A Score-based Framework for Zero-shot Protein Conformation Sampling</span><small>arXiv</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://openreview.net/forum?id=NO3QwxuHv9#all" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">23</span>
-              <span class="paper-text"><span class="paper-title">Score-based Enhanced Sampling for Protein Molecular Dynamics</span><small>OpenReview</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://pubs.acs.org/doi/abs/10.1021/acs.jcim.3c00112" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">24</span>
-              <span class="paper-text"><span class="paper-title">Phosphorylation Modification Force Field FB18CMAP Improving Conformation Sampling of Phosphoproteins</span><small>Journal of Chemical Information and Modeling</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://arxiv.org/abs/2210.08761" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">25</span>
-              <span class="paper-text"><span class="paper-title">Protein Sequence and Structure Co-Design with Equivariant Translation</span><small>arXiv</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.nature.com/articles/s41467-022-35523-8" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">26</span>
-              <span class="paper-text"><span class="paper-title">Proteome-wide 3D structure prediction provides insights into the ancestral metabolism of ancient archaea and bacteria</span><small>Nature Communications</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://arxiv.org/abs/2210.06069" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">27</span>
-              <span class="paper-text"><span class="paper-title">E3Bind: An End-to-End Equivariant Network for Protein-Ligand Docking</span><small>arXiv</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.mdpi.com/1422-0067/23/19/11285" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">28</span>
-              <span class="paper-text"><span class="paper-title">Balanced Force Field ff03CMAP Improving the Dynamics Conformation Sampling of Phosphorylation Site</span><small>International Journal of Molecular Sciences</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://link.springer.com/article/10.1186/s40643-022-00539-x" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">29</span>
-              <span class="paper-text"><span class="paper-title">Catalytic properties and biological function of a PIWI-RE nuclease from Pseudomonas stutzeri</span><small>Springer Nature</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://dl.acm.org/doi/abs/10.1145/3503470.3503471" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">30</span>
-              <span class="paper-text"><span class="paper-title">ParaFold: Paralleling AlphaFold for Large-Scale Predictions</span><small>HPC Asia 2022 · IXPUG Workshop</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://pubs.rsc.org/en/content/articlelanding/2021/cp/d0cp06360f/unauth" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">31</span>
-              <span class="paper-text"><span class="paper-title">Mechanism of zinc ejection by disulfiram in nonstructural protein 5A</span><small>Royal Society of Chemistry</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://spj.science.org/doi/full/10.1097/JBR.0000000000000052" target="_blank" rel="noopener noreferrer">
-              <span class="paper-number" aria-hidden="true">32</span>
-              <span class="paper-text"><span class="paper-title">Combinatorial cell surface display system in Escherichia coli for noninvasive colorectal cancer detection</span><small>Science Partner Journals · Gas vesicles as reporters for bacterial binding to colorectal cancer cells</small></span>
-              <svg aria-hidden="true"><use href="#up-right"/></svg>
-            </a>
-          </li>
-        </ol>
+        </template>
       </section>
       <footer class="article-end">
         <a href="#home"><svg aria-hidden="true"><use href="#arrow"/></svg> Back</a>

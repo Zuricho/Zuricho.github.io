@@ -40,7 +40,7 @@ projects.forEach((button, i) => {
   button.addEventListener('click', () => {
     button.setAttribute('aria-expanded', 'true');
     detail.querySelector('img').src = button.querySelector('img').src;
-    detail.querySelector('h2').textContent = button.querySelector('span').textContent;
+    detail.querySelector('h2').textContent = button.querySelector('span').textContent.trim();
     detail.querySelector('.category').textContent = button.querySelector('small').textContent;
     detail.querySelector('.description').textContent = descriptions[i];
     collection.hidden = true;
@@ -354,64 +354,166 @@ const homeTitle = document.title;
 const search = reader.querySelector('input[type="search"]');
 const results = reader.querySelector('.results');
 const paperList = reader.querySelector('.paper-list');
-const papers = paperList.children;
+const paperCard = document.getElementById('paper-card');
+const topic = document.getElementById('paper-topic');
+const kind = document.getElementById('paper-kind');
+const year = document.getElementById('paper-year');
+const clear = reader.querySelector('.reset-filters');
+let papers = [];
 let reading = false;
 let camera = [];
 let readerOpener;
 
 function filterPapers() {
-  const words = search.value.toLowerCase().trim().split(/\s+/);
+  const terms = search.value.trim().toLowerCase().split(/\s+/);
   let matches = 0;
   for (const paper of papers) {
-    const text = paper.textContent.toLowerCase();
-    paper.hidden = !words.every(word => text.includes(word));
-    if (!paper.hidden) matches++;
+    const visible = (!year.value || year.value === paper.year)
+      && (!kind.value || kind.value === paper.kind)
+      && (!topic.value || paper.topics.includes(topic.value))
+      && terms.every(term => paper.keywords.includes(term));
+    paper.card.hidden = !visible;
+    if (visible) {
+      matches++;
+      for (const tag of paper.card.querySelectorAll('.tag')) {
+        tag.setAttribute('aria-pressed', String(tag.textContent === (tag.dataset.filter === 'kind' ? kind.value : topic.value)));
+      }
+    }
   }
-  results.textContent = search.value.trim()
-    ? (matches ? matches + ' of ' + papers.length + ' papers' : 'No matching papers. Try another title, author or venue.')
-    : '';
+  const active = Boolean(search.value.trim() || topic.value || kind.value || year.value);
+  results.parentElement.hidden = !active;
+  results.textContent = matches ? matches + ' of ' + papers.length + ' papers' : 'No matching papers';
+  for (const select of [topic, kind, year]) {
+    select.parentElement.classList.toggle('active', Boolean(select.value));
+  }
   if (reading) readingProgress();
 }
-search.addEventListener('input', filterPapers);
 
-// Keep the original Markdown workflow on GitHub Pages. The static list also
-// works offline, during loading, and when the Markdown file is unavailable.
-async function loadPapers() {
-  if (location.protocol === 'file:') return;
-  try {
-    const response = await fetch('research.md');
-    if (!response.ok) return;
-    const markdown = await response.text();
-    const list = markdown.split(/^## Full Paper List\s*$/im)[1];
-    if (!list) return;
-    const rows = list.split('\n').filter(line => /^\d+\.\s/.test(line));
-    if (!rows.length) return;
-
-    const originals = new Map(Array.from(papers, li => [li.querySelector('a').href, li]));
-    const fragment = document.createDocumentFragment();
-    for (const [i, line] of rows.entries()) {
-      const parts = line.match(/^\d+\.\s+(.*?)\[([^\]]+)\]\((https?:\/\/[^)]+)\)(.*)$/);
-      if (!parts) return;
-      const [, authors, title, link, venue] = parts;
-      const old = originals.get(link);
-      const item = (old || papers[0]).cloneNode(true);
-      item.querySelector('a').href = link;
-      item.querySelector('.paper-number').textContent = String(i + 1).padStart(2, '0');
-      item.querySelector('.paper-title').textContent = title;
-      const citation = [authors, venue].map(t => t.replace(/\*/g, '').trim()).filter(Boolean);
-      if (citation.length || !old) {
-        item.querySelector('small').textContent = citation.join(' · ') || new URL(link).hostname;
-      }
-      fragment.append(item);
-    }
-    paperList.replaceChildren(fragment);
-    document.querySelectorAll('[data-count]').forEach(el => { el.textContent = papers.length; });
-    filterPapers();
-  } catch {
-    // The embedded copy remains usable even if the request fails.
-  }
+function clearFilters() {
+  search.value = topic.value = kind.value = year.value = '';
+  filterPapers();
 }
-loadPapers();
+
+search.addEventListener('input', filterPapers);
+for (const select of [topic, kind, year]) select.addEventListener('change', filterPapers);
+clear.addEventListener('click', () => {
+  clearFilters();
+  search.focus({ preventScroll: true });
+});
+
+const colors = {
+  'Protein design': 'rose', 'Antibodies': 'rose', 'Machine learning': 'blue',
+  'Structure': 'teal', 'Evolution': 'teal', 'Genomics': 'teal',
+  'Dynamics': 'violet', 'Biophysics': 'violet', 'Function': 'amber', 'Enzymes': 'amber'
+};
+function tag(value, filter) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'tag';
+  button.dataset.filter = filter === kind ? 'kind' : 'topic';
+  button.dataset.color = colors[value] || 'gray';
+  button.textContent = value;
+  button.setAttribute('aria-label', 'Filter by ' + value);
+  button.addEventListener('click', () => {
+    filter.value = filter.value === value ? '' : value;
+    filterPapers();
+    const top = reader.querySelector('.paper-tools').getBoundingClientRect().top;
+    if (top < masthead.getBoundingClientRect().bottom + 20) jumpToSection('full-paper-list');
+    filter.focus({ preventScroll: true });
+  });
+  return button;
+}
+
+// Parse just the numbered citations and the optional Scholar annotations.
+// Links and labels from Markdown are assigned as data, never injected as HTML.
+function parseBibliography(markdown) {
+  const list = markdown.split(/^## Full Paper List\s*$/im)[1];
+  if (!list) return [];
+  const rows = list.split('\n').filter(line => /^\d+\.\s/.test(line));
+  const entries = [];
+  for (const row of rows) {
+    const [body, annotation = ''] = row.split('<!--');
+    const parts = body.trim().match(/^\d+\.\s+(.*?)\[(.+)\]\((https?:\/\/[^\s)]+)\)(.*)$/);
+    if (!parts) return [];
+    const [, authors, title, url, source] = parts;
+    const [, kind, topics, alternate] = annotation.replace('-->', '').split('|').map(t => t.trim());
+    const date = source.match(/\((\d{4})\)\.?$/);
+    const venue = source.slice(0, date?.index).replace(/\*/g, '').trim() || new URL(url).hostname;
+    entries.push({
+      title, url, authors: authors.trim(), venue, year: date?.[1] || '',
+      kind: kind || 'Paper', topics: (topics || '').split(',').map(t => t.trim()).filter(Boolean),
+      alternate: /^https?:\/\//.test(alternate) ? alternate : ''
+    });
+  }
+  return entries;
+}
+
+function renderCard(paper) {
+  const el = paperCard.content.firstElementChild.cloneNode(true);
+  const link = el.querySelector('.paper-title');
+  link.href = paper.url;
+  link.textContent = paper.title;
+  el.querySelector('.venue').textContent = paper.venue;
+  const yearLabel = el.querySelector('.year');
+  yearLabel.title = 'Year on Google Scholar';
+  yearLabel.textContent = /\b(19|20)\d{2}\b/.test(paper.venue) && paper.year && !paper.venue.includes(paper.year)
+    ? 'Scholar ' + paper.year : paper.year;
+  const authors = el.querySelector('.authors');
+  for (const part of paper.authors.split(/(\bB Zhong\b|\bBozitao Zhong\b)/gi)) {
+    if (/^(B|Bozitao) Zhong$/i.test(part)) {
+      const author = document.createElement('strong');
+      author.textContent = 'B Zhong';
+      authors.append(author);
+    } else authors.append(part);
+  }
+  const tags = el.querySelector('.paper-tags');
+  tags.append(tag(paper.kind, kind), ...paper.topics.map(t => tag(t, topic)));
+  if (paper.alternate) {
+    const previous = document.createElement('a');
+    previous.href = paper.alternate;
+    previous.target = '_blank';
+    previous.rel = 'noopener noreferrer';
+    previous.textContent = 'Preprint ↗';
+    tags.append(previous);
+  }
+  paper.card = el;
+  paper.keywords = [paper.title, paper.venue, paper.authors, paper.year, paper.kind, ...paper.topics].join(' ').toLowerCase();
+  return el;
+}
+
+function setChoices(select, choices) {
+  const previous = select.value;
+  select.replaceChildren(select.firstElementChild);
+  for (const value of choices) {
+    if (value) select.add(new Option(value, value));
+  }
+  if (choices.includes(previous)) select.value = previous;
+}
+
+function displayPapers(markdown) {
+  const records = parseBibliography(markdown);
+  if (!records.length) return;
+  papers = records;
+  setChoices(topic, [...new Set(papers.flatMap(p => p.topics))].sort());
+  setChoices(year, [...new Set(papers.map(p => p.year))].sort().reverse());
+  setChoices(kind, [...new Set(papers.map(p => p.kind))].sort());
+  paperList.replaceChildren(...papers.map(renderCard));
+  document.querySelectorAll('[data-count]').forEach(el => { el.textContent = papers.length; });
+  filterPapers();
+}
+
+// Render synchronously so the glass expands to the correct size, also on file://.
+// A more recent manual Markdown edit can override the offline copy on Pages.
+const syncDate = new Date(publicationSnapshot.updated + 'T12:00:00Z');
+reader.querySelector('.sync-date').textContent = 'Updated ' + syncDate.toLocaleDateString('en-US', {
+  month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC'
+});
+displayPapers(publicationSnapshot.markdown);
+if (location.protocol !== 'file:') {
+  fetch('research.md').then(response => response.ok ? response.text() : '').then(text => {
+    if (text && text !== publicationSnapshot.markdown) displayPapers(text);
+  }).catch(() => { /* Keep the local snapshot when offline. */ });
+}
 
 function readingProgress() {
   const range = reader.scrollHeight - reader.clientHeight;
@@ -569,12 +671,12 @@ function followHash(animate = true) {
     }
     reader.classList.toggle('papers-only', publications);
     readerTitle.textContent = publications ? 'Publications' : 'Research';
-    articleArt.src = publications ? 'assets/bloom.webp' : 'assets/knot.webp';
+    articleArt.src = publications ? 'assets/books.webp' : 'assets/protein.webp';
+    articleArt.alt = publications ? '' : 'Trp-cage miniprotein, PDB 1L2Y';
     for (const link of document.querySelectorAll('.reader-back, .article-end a')) {
       link.hash = panels[current].id;
     }
-    search.value = '';
-    filterPapers();
+    clearFilters();
     const section = new URLSearchParams(query).get('id');
     showReader(true, animate && !section);
     if (section) {

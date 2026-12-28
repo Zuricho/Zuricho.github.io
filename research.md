@@ -24,69 +24,52 @@
 
 ## Full Paper List
 
-1. Ji, X. *et al.* [Personalized Energy Adaptation through Reweighting Learning (PEARL) Force Field for Intrinsically Disordered Proteins.](https://doi.org/10.1021/acs.jcim.5c00140) *J. Chem. Inf. Model.* **65**, 3669–3681 (2025).
-2. Li, M. *et al.* [Harnessing A Unified Multi-modal Sequence Modeling to unveil Protein-DNA Interdependency.](https://www.biorxiv.org/content/10.1101/2025.02.26.640480v2.abstract) Preprint at https://doi.org/10.1101/2025.02.26.640480 (2025).
-3. Yu, Y., Jiang, F., Zhong, B., Hong, L. & Li, M. [Entropy-driven zero-shot deep learning model selection for viral proteins.](https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.7.013229) *Phys. Rev. Research* **7**, 013229 (2025).
-4. [Discovery of Expression-Governing Residues in Proteins](https://www.biorxiv.org/content/10.1101/2025.01.06.631498v1.abstract)
-5. Zhou, B. *et al.* [Protein engineering in the deep learning era.](https://onlinelibrary.wiley.com/doi/full/10.1002/mlf2.12157) *mLife* **3**, 477–491 (2024).
-   
-6. Tan, Y., Zheng, L., Zhong, B., Hong, L. & Zhou, B. [Protein Representation Learning with Sequence Information Embedding: Does it Always Lead to a Better Performance?](https://ieeexplore.ieee.org/abstract/document/10822035) in 2024 *IEEE International Conference on Bioinformatics and Biomedicine (BIBM)* 233–239 (2024).
-
-7. Li, M. *et al.* [Learning temperature-aware representations from millions of annotated protein sequences.](https://openreview.net/forum?id=sOU2rNqo90) in *Neurips 2024 Workshop Foundation Models for Science* (2024).
-
-8. [A conditional protein diffusion model generates artificial programmable endonuclease sequences with enhanced activity](https://www.nature.com/articles/s41421-024-00728-2)
-
-9.  [Pretrainable geometric graph neural network for antibody affinity maturation](https://www.nature.com/articles/s41467-024-51563-8)
-
-10. [ReactZyme: A Benchmark for Enzyme-Reaction Prediction](https://proceedings.neurips.cc/paper_files/paper/2024/hash/2e68b2367d2e0bc8dd6f0ff86e07c2eb-Abstract-Datasets_and_Benchmarks_Track.html)
-
-11. [Autoregressive Enzyme Function Prediction with Multi-scale Multi-modality Fusion](https://arxiv.org/abs/2408.06391)
-
-12. [Simple, Efficient, and Scalable Structure-Aware Adapter Boosts Protein Language Models](https://pubs.acs.org/doi/abs/10.1021/acs.jcim.4c00689)
-
-13. [Precise Generation of Conformational Ensembles for Intrinsically Disordered Proteins via Fine-tuned Diffusion Models](https://www.biorxiv.org/content/10.1101/2024.05.05.592611v3.abstract)
-
-14. [ProSST: Protein Language Modeling with Quantized Structure and Disentangled Attention](https://www.biorxiv.org/content/10.1101/2024.04.15.589672v3.abstract)
-
-15. [Fusing Neural and Physical: Augment Protein Conformation Sampling with Tractable Simulations](https://arxiv.org/abs/2402.10433)
-
-16. [Scaffold-Lab: Critical Evaluation and Ranking of Protein Backbone Generation Methods in A Unified Framework](https://www.biorxiv.org/content/10.1101/2024.02.10.579743v3.abstract)
-
-17. [Harnessing Protein Language Model for Structure-Based Discovery of Highly Efficient and Robust PET Hydrolases](https://www.biorxiv.org/content/10.1101/2024.11.13.623508v1.abstract)
-
-18. [How to select the best zero-shot model for the viral proteins?](https://www.biorxiv.org/content/10.1101/2024.10.06.616860v1.abstract)
-
-19. [Mn2+-induced structural flexibility enhances the entire catalytic cycle and the cleavage of mismatches in prokaryotic argonaute proteins](https://pubs.rsc.org/en/content/articlehtml/2024/sc/d3sc06221j)
-
-20. [DiffPack: A Torsional Diffusion Model for Autoregressive Protein Side-Chain Packing](https://proceedings.neurips.cc/paper_files/paper/2023/hash/96a54c09569ebbdd9ecb22f5012e6b66-Abstract-Conference.html)
-
-21. [PDB-Struct: A Comprehensive Benchmark for Structure-based Protein Design](https://arxiv.org/abs/2312.00080)
-
-22. [Str2Str: A Score-based Framework for Zero-shot Protein Conformation Sampling](https://arxiv.org/abs/2306.03117)
-
-23. [Score-based Enhanced Sampling for Protein Molecular Dynamics](https://openreview.net/forum?id=NO3QwxuHv9#all)
-
-24. [Phosphorylation Modification Force Field FB18CMAP Improving Conformation Sampling of Phosphoproteins](https://pubs.acs.org/doi/abs/10.1021/acs.jcim.3c00112)
-
-25. [Protein Sequence and Structure Co-Design with Equivariant Translation](https://arxiv.org/abs/2210.08761)
-
-26. [Proteome-wide 3D structure prediction provides insights into the ancestral metabolism of ancient archaea and bacteria](https://www.nature.com/articles/s41467-022-35523-8)
-
-27. [E3Bind: An End-to-End Equivariant Network for Protein-Ligand Docking](https://arxiv.org/abs/2210.06069)
-
-
-28. [Balanced Force Field ff03CMAP Improving the Dynamics Conformation Sampling of Phosphorylation Site](https://www.mdpi.com/1422-0067/23/19/11285)
-
-29. [Catalytic properties and biological function of a PIWI-RE nuclease from Pseudomonas stutzeri](https://link.springer.com/article/10.1186/s40643-022-00539-x)
-
-30. [ParaFold: Paralleling AlphaFold for Large-Scale Predictions](https://dl.acm.org/doi/abs/10.1145/3503470.3503471)
-
-
-31. [Mechanism of zinc ejection by disulfiram in nonstructural protein 5A](https://pubs.rsc.org/en/content/articlelanding/2021/cp/d0cp06360f/unauth)
-
-
-
-32. [Combinatorial cell surface display system in Escherichia coli for noninvasive colorectal cancer detection](https://spj.science.org/doi/full/10.1097/JBR.0000000000000052)
+1. Y Tan, G Sun, F Jiang, D Ye, J Yu, J Su, J Qian, Y Zhang, Z Zhang et al. [Benchmarking large language models for antibody binding prediction with BaGround](https://arxiv.org/abs/2612.21346) arXiv (2026). <!-- 35N4QoGY0k4C | Preprint | Antibodies, Benchmarks |  -->
+2. Y Liu, Y Tan, B Zhong, P Tan, B Wu, Y Sun, L Zheng, L Hong [Deep Learning-Initiated Closed-Loop Engineering of Brazzein for Enhanced Sweet-Taste Receptor Activation](https://doi.org/10.1021/acs.jafc.6c11441) Journal of Agricultural and Food Chemistry (2026). <!-- lSLTfruPkqcC | Journal | Protein design, Machine learning |  -->
+3. E Su, X Liu, Y Wang, B Zhong, P Li, J Wu, M Li, X Ma, A Wang, L Hong et al. [PROTEAN: Beyond De Novo Generation—Can LLM Agents Perform Text-Guided Protein Structure Editing?](https://arxiv.org/abs/2610.17765) arXiv (2026). <!-- J_g5lzvAfSwC | Preprint | Structure, Protein design |  -->
+4. Y Tan, Q Tian, G Sun, B Zhong, M Li, Y Yu, N Dong, L Hong [A General Harness for Protein Foundation Model Fitness Prediction](https://arxiv.org/abs/2609.34654) arXiv (2026). <!-- NaGl4SEjCO4C | Preprint | Benchmarks, Machine learning |  -->
+5. C Tang, Y Wang, J Wu, L Wang, S Tang, P Li, E Su, J Yao, J Xiao, Y Shi et al. [Accurate, Interdisciplinary and Transparent Structure-property Understanding with Deep Native Structural Reasoning](https://arxiv.org/abs/2607.07708) arXiv (2026). <!-- RGFaLdJalmkC | Preprint | Structure, Machine learning |  -->
+6. B Wu, M Li, J Zhang, J Li, X Wang, B Zhong, J Liu, Y Liu, B Wang, Y Tan et al. [Deep learning-guided design of hydrolases for crystalline PET depolymerization](https://doi.org/10.64898/2026.06.04.730138) bioRxiv (2026). <!-- O3NaXMp0MMsC | Preprint | Enzymes, Protein design |  -->
+7. Z Zheng, B Zhang, B Zhong, J Yu, K Liu, Z Li, J Zhu, T Wei, HF Chen [Scaffold-Lab: Critical evaluation and ranking of protein backbone generation methods in a unified framework](https://doi.org/10.1371/journal.pcbi.1014290) PLOS Computational Biology (2026). <!-- ULOm3_A8WrAC | Journal | Structure, Benchmarks | https://www.biorxiv.org/content/10.1101/2024.02.10.579743v3.abstract -->
+8. Y Yu, F Jiang, X Ma, L Zhang, B Zhong, W Ouyang, G Fan, H Yu, L Hong et al. [Venus-MAXWELL: efficient learning of protein-mutation stability landscapes using protein language models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/c88d0c9bea6230b518ce71268c8e49e0-Abstract-Conference.html) NeurIPS 2025 (2026). <!-- k_IJM867U9cC | Conference | Biophysics, Machine learning |  -->
+9. F Jiang, L Kang, M Li, B Zhong, X Chen, B Wu, M Li, Y Yu, L Hong [Deep learning-guided dual-fitness evolution of T7 RNA polymerase for enhanced stability and activity](https://doi.org/10.1093/nar/gkag259) Nucleic Acids Research (2026). <!-- NMxIlDl6LWMC | Journal | Evolution, Enzymes |  -->
+10. Y Tan, L Zhang, M Li, Y Yu, B Zhong, B Zhou, N Dong, L Hong [Self-evolving AI agents for protein discovery and directed evolution](https://arxiv.org/abs/2603.27303) arXiv (2026). <!-- YFjsv_pBGBYC | Preprint | Evolution, Machine learning |  -->
+11. Z Zhou, Y Hu, Y Zhang, X Fu, R Huang, B Zhong, X Cheng, J Huang, Q Xu et al. [Reaction-Conditioned Enzyme Discovery with Multimodal Deep Learning](https://doi.org/10.64898/2026.03.09.710689) bioRxiv (2026). <!-- GnPB-g6toBAC | Preprint | Enzymes, Machine learning |  -->
+12. Y Tan, Y Yu, C Wu, B Zhong, M Li, G Fan, J Zhu, Y Liang, N Dong, L Hong [Rank-and-Reason: Multi-agent collaboration accelerates zero-shot protein mutation prediction](https://arxiv.org/abs/2602.00197) arXiv (2026). <!-- hMod-77fHWUC | Preprint | Machine learning, Function |  -->
+13. Y Zhang, G Sun, H Li, L Zhang, B Zhong, W Huang, Y Tan, F Wu, F Jiang et al. [AbGround: Independent benchmarking of AI-designed VHH antibodies reveals a reproducibility gap](https://doi.org/10.64898/2026.11.30.770269) bioRxiv (2026). <!-- vV6vV6tmYwMC | Preprint | Antibodies, Benchmarks |  -->
+14. L Zhang, Y Zhang, Y Tan, F Jiang, B Zhong, X Cheng, L Hong, M Li, Y Yu [VenusGenome: Genome-Aware Masked Autoencoding for Microbial Genome Representation Learning](https://doi.org/10.64898/2026.10.24.761516) bioRxiv (2026). <!-- RYcK_YlVTxYC | Preprint | Genomics, Machine learning |  -->
+15. J Zhu, Z Li, Z Zheng, B Zhang, B Zhong, J Bai, X Hong, T Wang, T Wei et al. [Accurate generation of conformational ensembles for intrinsically disordered proteins with IDPFold](https://doi.org/10.1002/advs.202511636) Advanced Science (2025). <!-- maZDTaKrznsC | Journal | Dynamics, Structure | https://www.biorxiv.org/content/10.1101/2024.05.05.592611v3.abstract -->
+16. D Rong, B Zhong, W Zheng, L Hong, N Liu [Autoregressive enzyme function prediction with multi-scale multi-modality fusion](https://doi.org/10.1093/bib/bbaf476) Briefings in Bioinformatics (2025). <!-- L8Ckcad2t8MC | Journal | Function, Enzymes | https://arxiv.org/abs/2408.06391 -->
+17. B Wu*, B Zhong*, L Zheng, R Huang, S Jiang, M Li, L Hong, P Tan [Harnessing protein language model for structure-based discovery of highly efficient and robust PET hydrolases](https://doi.org/10.1038/s41467-025-61599-z) Nature Communications (2025). <!-- mB3voiENLucC | Journal | Enzymes, Protein design | https://www.biorxiv.org/content/10.1101/2024.11.13.623508v1.abstract -->
+18. Y Guo, F Guo, B Zhong, X Chen, X Yuan, XM Jin, H Tang [Quantum-Enhanced Computing for the Antiferromagnetic J₁−J₂ Heisenberg Model](https://doi.org/10.1002/qute.202300240) Advanced Quantum Technologies (2025). <!-- isC4tDSrTZIC | Journal | Biophysics |  -->
+19. M Li, B Zhong, Y Yu, F Jiang, L Zhang, Y Tan, H Yu, G Fan, L Hong [DeepSeek model analysis and its applications in AI-assistant protein engineering](https://synbioj.cip.com.cn/EN/10.12211/2096-8280.2025-041) Synthetic Biology Journal (2025). <!-- ns9cj8rnVeAC | Journal | Machine learning, Protein design |  -->
+20. Y Tan, W Gou, B Zhong, L Hong, H Yu, B Zhou [VenusX: unlocking fine-grained functional understanding of proteins](https://proceedings.iclr.cc/paper_files/paper/2026/hash/49c1879ae366644ce2c17fb39ddea982-Abstract-Conference.html) ICLR 2026 (2025). <!-- TFP_iSt0sucC | Conference | Function, Machine learning |  -->
+21. X Ji, J Zhu, B Zhong, Z Li, T Choi, X Cui, T Wei, HF Chen [Personalized Energy Adaptation through Reweighting Learning (PEARL) Force Field for Intrinsically Disordered Proteins](https://doi.org/10.1021/acs.jcim.5c00140) Journal of Chemical Information and Modeling (2025). <!-- iH-uZ7U-co4C | Journal | Dynamics, Biophysics |  -->
+22. M Li, Y Ren, P Ye, J Cheng, X Ma, Y Cai, W Ouyang, B Zhong, B Wu et al. [Harnessing A Unified Multi-modal Sequence Modeling to unveil Protein-DNA Interdependency](https://www.biorxiv.org/content/10.1101/2025.02.26.640480v2.abstract) bioRxiv (2025). <!-- j3f4tGmQtD8C | Preprint | Genomics, Machine learning |  -->
+23. Y Yu, F Jiang, B Zhong, L Hong, M Li [Entropy-driven zero-shot deep learning model selection for viral proteins](https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.7.013229) Physical Review Research (2025). <!-- 4JMBOYKVnBMC | Journal | Machine learning |  -->
+24. F Jiang, M Li, B Wu, L Zhang, B Zhong, Y Yu, L Hong [Discovery of Expression-Governing Residues in Proteins](https://www.biorxiv.org/content/10.1101/2025.01.06.631498v1.abstract) bioRxiv (2025). <!-- RHpTSmoSYBkC | Preprint | Function |  -->
+25. Y Tan, L Zheng, B Zhong, L Hong, B Zhou [Protein representation learning with sequence information embedding: Does it always lead to a better performance?](https://ieeexplore.ieee.org/abstract/document/10822035) IEEE BIBM (2024). <!-- 9ZlFYXVOiuMC | Conference | Machine learning |  -->
+26. B Zhou, Y Tan, Y Hu, L Zheng, B Zhong, L Hong [Protein engineering in the deep learning era](https://onlinelibrary.wiley.com/doi/full/10.1002/mlf2.12157) mLife (2024). <!-- _Qo2XoVZTnwC | Journal | Protein design, Machine learning |  -->
+27. M Li, L Zhang, Z Wang, B Zhong, P Tan, J Cheng, B Zhou, L Hong, H Yu [Learning temperature-aware representations from millions of annotated protein sequences](https://openreview.net/forum?id=sOU2rNqo90) NeurIPS FM4Science Workshop (2024). <!-- hFOr9nPyWt4C | Workshop | Machine learning, Biophysics |  -->
+28. Y Yu, F Jiang, B Zhong, L Hong, M Li [How to select the best zero-shot model for the viral proteins?](https://www.biorxiv.org/content/10.1101/2024.10.06.616860v1.abstract) bioRxiv (2024). <!-- -f6ydRqryjwC | Preprint | Machine learning |  -->
+29. B Zhou, L Zheng, B Wu, K Yi, B Zhong, Y Tan, Q Liu, P Liò, L Hong [A conditional protein diffusion model generates artificial programmable endonuclease sequences with enhanced activity](https://www.nature.com/articles/s41421-024-00728-2) Cell Discovery (2024). <!-- IWHjjKOFINEC | Journal | Protein design, Enzymes |  -->
+30. H Cai*, Z Zhang*, M Wang*, B Zhong*, Q Li, Y Zhong, Y Wu, T Ying et al. [Pretrainable geometric graph neural network for antibody affinity maturation](https://www.nature.com/articles/s41467-024-51563-8) Nature Communications (2024). <!-- 3fE2CSJIrl8C | Journal | Antibodies, Machine learning |  -->
+31. C Hua*, B Zhong*, S Luan, L Hong, G Wolf, D Precup, S Zheng [ReactZyme: A Benchmark for Enzyme-Reaction Prediction](https://proceedings.neurips.cc/paper_files/paper/2024/hash/2e68b2367d2e0bc8dd6f0ff86e07c2eb-Abstract-Datasets_and_Benchmarks_Track.html) NeurIPS Datasets and Benchmarks (2024). <!-- ZeXyd9-uunAC | Conference | Benchmarks, Enzymes |  -->
+32. Y Tan, M Li, B Zhou, B Zhong, L Zheng, P Tan, Z Zhou, H Yu, G Fan et al. [Simple, efficient, and scalable structure-aware adapter boosts protein language models](https://pubs.acs.org/doi/abs/10.1021/acs.jcim.4c00689) Journal of Chemical Information and Modeling (2024). <!-- qxL8FJ1GzNcC | Journal | Structure, Machine learning |  -->
+33. M Li, Y Tan, X Ma, B Zhong, H Yu, Z Zhou, W Ouyang, B Zhou, L Hong et al. [ProSST: Protein Language Modeling with Quantized Structure and Disentangled Attention](https://proceedings.neurips.cc/paper_files/paper/2024/hash/3ed57b293db0aab7cc30c44f45262348-Abstract-Conference.html) NeurIPS (2024). <!-- Wp0gIr-vW9MC | Conference | Structure, Machine learning | https://www.biorxiv.org/content/10.1101/2024.04.15.589672v3.abstract -->
+34. L Zheng, B Zhou, Y Yang, B Zan, B Zhong, B Wu, Y Feng, Q Liu, L Hong [Mn2+-induced structural flexibility enhances the entire catalytic cycle and the cleavage of mismatches in prokaryotic argonaute proteins](https://pubs.rsc.org/en/content/articlehtml/2024/sc/d3sc06221j) Chemical Science (2024). <!-- 4TOpqqG69KYC | Journal | Dynamics, Enzymes |  -->
+35. J Lu, Z Zhang, B Zhong, C Shi, J Tang [Fusing Neural and Physical: Augment Protein Conformation Sampling with Tractable Simulations](https://arxiv.org/abs/2402.10433) ICLR GEM Workshop (2024). <!-- YOwf2qJgpHMC | Workshop | Dynamics, Machine learning |  -->
+36. Y Zhang, Z Zhang, B Zhong, S Misra, J Tang [DiffPack: A torsional diffusion model for autoregressive protein side-chain packing](https://proceedings.neurips.cc/paper_files/paper/2023/hash/96a54c09569ebbdd9ecb22f5012e6b66-Abstract-Conference.html) NeurIPS (2023). <!-- 8k81kl-MbHgC | Conference | Structure, Machine learning |  -->
+37. C Wang, B Zhong, Z Zhang, N Chaudhary, S Misra, J Tang [PDB-Struct: A Comprehensive Benchmark for Structure-based Protein Design](https://arxiv.org/abs/2312.00080) NeurIPS Workshop (2023). <!-- Zph67rFs4hoC | Workshop | Benchmarks, Protein design |  -->
+38. J Lu, B Zhong, Z Zhang, J Tang [Str2Str: A score-based framework for zero-shot protein conformation sampling](https://proceedings.iclr.cc/paper_files/paper/2024/hash/2c3b636b64ca1dfdae3e096e4deeaa42-Abstract-Conference.html) ICLR 2024 (2023). <!-- _kc_bZDykSQC | Conference | Dynamics, Structure | https://arxiv.org/abs/2306.03117 -->
+39. J Lu, B Zhong, J Tang [Score-based Enhanced Sampling for Protein Molecular Dynamics](https://openreview.net/forum?id=NO3QwxuHv9#all) ICML SPIGM Workshop (2023). <!-- MXK_kJrjxJIC | Workshop | Dynamics, Biophysics |  -->
+40. G Song, B Zhong, B Zhang, AU Rehman, HF Chen [Phosphorylation modification force field FB18CMAP improving conformation sampling of phosphoproteins](https://pubs.acs.org/doi/abs/10.1021/acs.jcim.3c00112) Journal of Chemical Information and Modeling (2023). <!-- 5nxA0vEk-isC | Journal | Dynamics, Biophysics |  -->
+41. C Shi, C Wang, J Lu, B Zhong, J Tang [Protein sequence and structure co-design with equivariant translation](https://openreview.net/forum?id=pRCMXcfdihq) ICLR (2023). <!-- hqOjcs7Dif8C | Conference | Protein design, Structure | https://arxiv.org/abs/2210.08761 -->
+42. W Zhao*, B Zhong*, L Zheng, P Tan, Y Wang, H Leng, N de Souza, Z Liu et al. [Proteome-wide 3D structure prediction provides insights into the ancestral metabolism of ancient archaea and bacteria](https://www.nature.com/articles/s41467-022-35523-8) Nature Communications (2022). <!-- 0EnyYjriUFMC | Journal | Structure, Evolution |  -->
+43. Y Zhang, H Cai, C Shi, B Zhong, J Tang [E3Bind: An end-to-end equivariant network for protein-ligand docking](https://openreview.net/forum?id=sO1QiAftQFv) ICLR 2023 (2022). <!-- UebtZRa9Y70C | Conference | Structure, Machine learning | https://arxiv.org/abs/2210.06069 -->
+44. B Zhong, G Song, HF Chen [Balanced Force Field ff03CMAP Improving the Dynamics Conformation Sampling of Phosphorylation Site](https://www.mdpi.com/1422-0067/23/19/11285) International Journal of Molecular Sciences (2022). <!-- Se3iqnhoufwC | Journal | Dynamics, Biophysics |  -->
+45. F Huang, X Xu, H Dong, N Li, B Zhong, H Lu, Q Liu, Y Feng [Catalytic properties and biological function of a PIWI-RE nuclease from Pseudomonas stutzeri](https://link.springer.com/article/10.1186/s40643-022-00539-x) Bioresources and Bioprocessing (2022). <!-- roLk4NBRz8UC | Journal | Enzymes, Function |  -->
+46. B Zhong, X Su, M Wen, S Zuo, L Hong, J Lin [ParaFold: paralleling AlphaFold for large-scale predictions](https://dl.acm.org/doi/abs/10.1145/3503470.3503471) HPC Asia Workshop (2022). <!-- WF5omc3nYNoC | Workshop | Structure |  -->
+47. AU Rehman, G Zhen, B Zhong, D Ni, J Li, A Nasir, MT Gabr, H Rafiq et al. [Mechanism of zinc ejection by disulfiram in nonstructural protein 5A](https://pubs.rsc.org/en/content/articlelanding/2021/cp/d0cp06360f/unauth) Physical Chemistry Chemical Physics (2021). <!-- d1gkVwhDpl0C | Journal | Biophysics, Function |  -->
+48. C Hsiao, Q Fang, S Zheng, P He, K Zhang, Y Hong, Y Ran, S Sun, Z Liu et al. [Combinatorial cell surface display system in Escherichia coli for noninvasive colorectal cancer detection](https://spj.science.org/doi/full/10.1097/JBR.0000000000000052) Journal of Bio-X Research (2019). <!-- u5HHmVD_uO8C | Journal | Protein design, Function |  -->
     - Using gas vesicle protein to report E. coli which bind to colerectal cancer cells
-
-
